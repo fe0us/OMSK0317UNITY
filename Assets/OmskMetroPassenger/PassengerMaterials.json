@@ -1,0 +1,186 @@
+{
+  "materials": [
+    {
+      "key": "Passenger_Mat_00",
+      "label": "Брюки · грязная шерсть",
+      "baseTexture": "",
+      "roughnessTexture": "",
+      "maskTexture": "",
+      "rgb": [
+        0.23209419233641687,
+        0.24009367041806257,
+        0.22376980947675484
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75
+    },
+    {
+      "key": "Passenger_Mat_01",
+      "label": "Глубина капюшона",
+      "baseTexture": "",
+      "roughnessTexture": "",
+      "maskTexture": "",
+      "rgb": [
+        0.024548000413924454,
+        0.03229999927803874,
+        0.040052001150324944
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8600000143051147
+    },
+    {
+      "key": "Passenger_Mat_02",
+      "label": "Кисти · серовато-бледная кожа",
+      "baseTexture": "Passenger_Skin_D.png",
+      "roughnessTexture": "",
+      "maskTexture": "",
+      "rgb": [
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.4000000059604645
+    },
+    {
+      "key": "Passenger_Mat_03",
+      "label": "Ногти · потускневший кератин",
+      "baseTexture": "",
+      "roughnessTexture": "",
+      "maskTexture": "",
+      "rgb": [
+        0.41822332956445996,
+        0.4353444398246758,
+        0.39297793371048495
+      ],
+      "metallic": 0.0,
+      "roughness": 0.27000001072883606
+    },
+    {
+      "key": "Passenger_Mat_04",
+      "label": "Пальто · вымокший брезент",
+      "baseTexture": "Passenger_Coat_D.png",
+      "roughnessTexture": "Passenger_Coat_R.png",
+      "maskTexture": "Passenger_Coat_Mask.png",
+      "rgb": [
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.41999998688697815
+    },
+    {
+      "key": "Passenger_Mat_05",
+      "label": "Подкладка капюшона",
+      "baseTexture": "",
+      "roughnessTexture": "",
+      "maskTexture": "",
+      "rgb": [
+        0.10612616759382976,
+        0.12315819885651544,
+        0.12835403856590433
+      ],
+      "metallic": 0.0,
+      "roughness": 0.7900000214576721
+    },
+    {
+      "key": "Passenger_Mat_06",
+      "label": "Подошва · резина",
+      "baseTexture": "",
+      "roughnessTexture": "",
+      "maskTexture": "",
+      "rgb": [
+        0.17558162297422616,
+        0.18281266418082706,
+        0.17184408839511128
+      ],
+      "metallic": 0.0,
+      "roughness": 0.6600000262260437
+    },
+    {
+      "key": "Passenger_Mat_07",
+      "label": "Пояс · промокшая кожа",
+      "baseTexture": "",
+      "roughnessTexture": "",
+      "maskTexture": "",
+      "rgb": [
+        0.22935726095216635,
+        0.23209419233641687,
+        0.20906559884520182
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5099999904632568
+    },
+    {
+      "key": "Passenger_Mat_08",
+      "label": "Пряжка · окисленная сталь",
+      "baseTexture": "",
+      "roughnessTexture": "",
+      "maskTexture": "",
+      "rgb": [
+        0.3655646289803085,
+        0.37651566544884163,
+        0.3558497446689142
+      ],
+      "metallic": 0.6299999952316284,
+      "roughness": 0.36000001430511475
+    },
+    {
+      "key": "Passenger_Mat_09",
+      "label": "Пуговицы · тёмный рог",
+      "baseTexture": "",
+      "roughnessTexture": "",
+      "maskTexture": "",
+      "rgb": [
+        0.21508198637765458,
+        0.22935726095216635,
+        0.21802099786543028
+      ],
+      "metallic": 0.15000000596046448,
+      "roughness": 0.4099999964237213
+    },
+    {
+      "key": "Passenger_Mat_10",
+      "label": "Сапоги · мокрая кожа",
+      "baseTexture": "",
+      "roughnessTexture": "",
+      "maskTexture": "",
+      "rgb": [
+        0.1931150809759302,
+        0.20285091977097425,
+        0.19641911453503574
+      ],
+      "metallic": 0.0,
+      "roughness": 0.3199999928474426
+    },
+    {
+      "key": "Passenger_Mat_11",
+      "label": "Старый жетон · бронза",
+      "baseTexture": "",
+      "roughnessTexture": "",
+      "maskTexture": "",
+      "rgb": [
+        0.4901088506446643,
+        0.3900480027064357,
+        0.2827792898243003
+      ],
+      "metallic": 0.5799999833106995,
+      "roughness": 0.44999998807907104
+    },
+    {
+      "key": "Passenger_Mat_12",
+      "label": "Швы · вытертая окантовка",
+      "baseTexture": "",
+      "roughnessTexture": "",
+      "maskTexture": "",
+      "rgb": [
+        0.26941988467908484,
+        0.2891896841446965,
+        0.2784092860024425
+      ],
+      "metallic": 0.0,
+      "roughness": 0.4699999988079071
+    }
+  ]
+}

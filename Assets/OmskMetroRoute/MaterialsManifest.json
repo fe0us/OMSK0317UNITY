@@ -1,0 +1,2764 @@
+{
+  "materials": [
+    {
+      "key": "MAT_000",
+      "label": "M_Ceiling",
+      "diffuse": "T_00_Ceiling_D_D.png",
+      "normal": "T_01_Ceiling_N_N.png",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.699999988079071,
+      "metallic": 0.08500000089406967,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 0.27000001072883606
+    },
+    {
+      "key": "MAT_001",
+      "label": "M_Ceramic",
+      "diffuse": "T_02_Ceramic_D_D.png",
+      "normal": "T_03_Ceramic_N_N.png",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.25,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_002",
+      "label": "M_Granite",
+      "diffuse": "T_04_Granite_D_D.png",
+      "normal": "T_05_Granite_N_N.png",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.3100000023841858,
+      "metallic": 0.012000000104308128,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 0.6200000047683716
+    },
+    {
+      "key": "MAT_003",
+      "label": "M_Palette",
+      "diffuse": "T_06_Palette_D_D.png",
+      "normal": "",
+      "mask": "T_07_Palette_M_M.png",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.5799999833106995,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_004",
+      "label": "M_Pavers",
+      "diffuse": "T_08_Pavers_D_D.png",
+      "normal": "T_09_Pavers_N_N.png",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.6600000262260437,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_005",
+      "label": "M_Shutter",
+      "diffuse": "T_10_Shutter_D_D.png",
+      "normal": "T_11_Shutter_N_N.png",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.49000000953674316,
+      "metallic": 0.3700000047683716,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_086",
+      "label": "Архитектурный профиль · шлифованн",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.4731206,
+        0.5010346,
+        0.5031839
+      ],
+      "alpha": 1.0,
+      "roughness": 0.4699999988079071,
+      "metallic": 0.28999999165534973,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_095",
+      "label": "Архитектурный профиль · шлифованн.001",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.4731206,
+        0.5010346,
+        0.5031839
+      ],
+      "alpha": 1.0,
+      "roughness": 0.4699999988079071,
+      "metallic": 0.28999999165534973,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_006",
+      "label": "Афиша «Омск читает»",
+      "diffuse": "T_12_event_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.7300000190734863,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "label": "Афиши Омска · печать",
+      "key": "MAT_099",
+      "roughness": 0.78,
+      "normalStrength": 1.0,
+      "rgb": [
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "diffuse": "Omsk_Wall_Posters_Clamp_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "key": "MAT_007",
+      "label": "Бетон · опалубка",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.601243396864941,
+        0.601243396864941,
+        0.5748710099136345
+      ],
+      "alpha": 1.0,
+      "roughness": 0.8100000023841858,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_096",
+      "label": "Бетон · опалубка.001",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.601243396864941,
+        0.601243396864941,
+        0.5748710099136345
+      ],
+      "alpha": 1.0,
+      "roughness": 0.8100000023841858,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_008",
+      "label": "Библиотека · патинированная медь",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.3718705049124334,
+        0.34064343116362994,
+        0.31137887321768565
+      ],
+      "alpha": 1.0,
+      "roughness": 0.6100000143051147,
+      "metallic": 0.2199999988079071,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_009",
+      "label": "Библиотека · светлый камень",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.6651850891023338,
+        0.6294427904688459,
+        0.575775103776103
+      ],
+      "alpha": 1.0,
+      "roughness": 0.6800000071525574,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_010",
+      "label": "Библиотека · стекло",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.31899717742379763,
+        0.3810918544541135,
+        0.41687009583653056
+      ],
+      "alpha": 1.0,
+      "roughness": 0.2800000011920929,
+      "metallic": 0.33000001311302185,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_011",
+      "label": "Боковая штукатурка 0",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.5969513500736642,
+        0.5882464483242904,
+        0.555448792196429
+      ],
+      "alpha": 1.0,
+      "roughness": 0.8100000023841858,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_012",
+      "label": "Боковая штукатурка 1",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.5730573779483367,
+        0.582943355510297,
+        0.5666511652849927
+      ],
+      "alpha": 1.0,
+      "roughness": 0.8100000023841858,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_013",
+      "label": "Боковая штукатурка 2",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.5969513500736642,
+        0.5370987304831942,
+        0.4856515943861915
+      ],
+      "alpha": 1.0,
+      "roughness": 0.8100000023841858,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_014",
+      "label": "Боковая штукатурка 3",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.511667759298533,
+        0.563877161364279,
+        0.5811618792810855
+      ],
+      "alpha": 1.0,
+      "roughness": 0.8100000023841858,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_015",
+      "label": "Бордовая эмаль",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.559214734363261,
+        0.21802099786543028,
+        0.17184408839511128
+      ],
+      "alpha": 1.0,
+      "roughness": 0.5199999809265137,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_016",
+      "label": "Бурый гранит 2",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.4977885848387466,
+        0.4195711672580425,
+        0.3900480027064357
+      ],
+      "alpha": 1.0,
+      "roughness": 0.47999998927116394,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_017",
+      "label": "Бурый гранит 3",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.5148037625268015,
+        0.43276502275897055,
+        0.4030274822563398
+      ],
+      "alpha": 1.0,
+      "roughness": 0.47999998927116394,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_097",
+      "label": "Бурый гранит 3.001",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.5148037625268015,
+        0.43276502275897055,
+        0.4030274822563398
+      ],
+      "alpha": 1.0,
+      "roughness": 0.47999998927116394,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "label": "Глаза · зрачок",
+      "key": "MAT_100",
+      "roughness": 0.9399999976158142,
+      "normalStrength": 1.0,
+      "rgb": [
+        0.07846784507516008,
+        0.09985282129194903,
+        0.10612616759382976
+      ],
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Глаза · печатный блик",
+      "key": "MAT_101",
+      "roughness": 0.9300000071525574,
+      "normalStrength": 1.0,
+      "rgb": [
+        0.815250645058287,
+        0.8209798401712459,
+        0.7735730530007222
+      ],
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Глаза · серо-синяя радужка",
+      "key": "MAT_102",
+      "roughness": 0.8999999761581421,
+      "normalStrength": 1.0,
+      "rgb": [
+        0.16007763005392425,
+        0.2426936996865593,
+        0.2527895399852059
+      ],
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "key": "MAT_019",
+      "label": "Графитовая сталь",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.20285091977097425,
+        0.2265829329432993,
+        0.23209419233641687
+      ],
+      "alpha": 1.0,
+      "roughness": 0.5299999713897705,
+      "metallic": 0.28999999165534973,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "label": "Д-03 · бумажная лента",
+      "key": "MAT_104",
+      "rgb": [
+        0.7186445338090717,
+        0.6674307571366389,
+        0.563877161364279
+      ],
+      "roughness": 0.8899999856948853,
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Д-03 · картон",
+      "key": "MAT_105",
+      "rgb": [
+        0.5978129370066761,
+        0.5390678110313236,
+        0.43790501808722054
+      ],
+      "roughness": 0.9399999976158142,
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Д-03 · красная эмаль",
+      "key": "MAT_106",
+      "rgb": [
+        0.6071870535005401,
+        0.25524210361006955,
+        0.20906559884520182
+      ],
+      "roughness": 0.6200000047683716,
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Д-03 · маркировка и таблички",
+      "key": "MAT_107",
+      "rgb": [
+        1,
+        1,
+        1
+      ],
+      "roughness": 0.8199999928474426,
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "Omsk_Service_Decals_Clamp_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Д-03 · нижняя масляная краска",
+      "key": "MAT_108",
+      "rgb": [
+        0.4901088506446643,
+        0.5506951482012684,
+        0.503183947465668
+      ],
+      "roughness": 0.7400000095367432,
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Д-03 · светлая краска стен",
+      "key": "MAT_109",
+      "rgb": [
+        0.7021106479116876,
+        0.7069849795528169,
+        0.6583885092623014
+      ],
+      "roughness": 0.8999999761581421,
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Д-03 · серо-синяя порошковая эмаль",
+      "key": "MAT_110",
+      "rgb": [
+        0.24526231010897087,
+        0.32457140474158014,
+        0.35253901784546365
+      ],
+      "roughness": 0.6200000047683716,
+      "metallic": 0.11999999731779099,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Д-03 · серый металл щитов",
+      "key": "MAT_111",
+      "rgb": [
+        0.5106170245631846,
+        0.542978799705497,
+        0.5291291252734789
+      ],
+      "roughness": 0.7200000286102295,
+      "metallic": 0.09000000357627869,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Д-03 · стяжка пола",
+      "key": "MAT_112",
+      "rgb": [
+        1,
+        1,
+        1
+      ],
+      "roughness": 0.9200000166893005,
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "Omsk_Service_Concrete_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Д-03 · тёплый рассеиватель",
+      "key": "MAT_113",
+      "rgb": [
+        0.9776915566891456,
+        0.929957283270903,
+        0.8311622523379854
+      ],
+      "roughness": 0.46000000834465027,
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        2.3464598292938823,
+        2.231897568537805,
+        1.994789484876974
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Д-03 · эмаль автоматов",
+      "key": "MAT_114",
+      "rgb": [
+        0.8065564947839107,
+        0.8024568585870996,
+        0.7554169508836872
+      ],
+      "roughness": 0.6800000071525574,
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Д-03 · эмаль дверной коробки",
+      "key": "MAT_115",
+      "rgb": [
+        0.19641911453503574,
+        0.2478005298726647,
+        0.2576678286025318
+      ],
+      "roughness": 0.5899999737739563,
+      "metallic": 0.1599999964237213,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Двор · кора деревьев",
+      "key": "MAT_116",
+      "rgb": [
+        0.31899717742379763,
+        0.28060425418150625,
+        0.22935726095216635
+      ],
+      "roughness": 0.9200000166893005,
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Двор · листва 0",
+      "key": "MAT_117",
+      "rgb": [
+        0.2576678286025318,
+        0.30943930897604827,
+        0.2478005298726647
+      ],
+      "roughness": 0.9200000166893005,
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Двор · листва 1",
+      "key": "MAT_118",
+      "rgb": [
+        0.31137887321768565,
+        0.35419906886702873,
+        0.26479154921011056
+      ],
+      "roughness": 0.9200000166893005,
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Двор · листва 2",
+      "key": "MAT_119",
+      "rgb": [
+        0.24526231010897087,
+        0.28060425418150625,
+        0.22376980947675484
+      ],
+      "roughness": 0.9200000166893005,
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "label": "Двор · приглушённый газон",
+      "key": "MAT_120",
+      "rgb": [
+        0.29543712673502753,
+        0.32822476983140647,
+        0.2576678286025318
+      ],
+      "roughness": 0.9200000166893005,
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "normalStrength": 1.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "key": "MAT_020",
+      "label": "Дорожная краска · выцветшая",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.8094681526358262,
+        0.8006914740408875,
+        0.7579550708656749
+      ],
+      "alpha": 1.0,
+      "roughness": 0.800000011920929,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_021",
+      "label": "Доска · сухая сосна",
+      "diffuse": "T_14_Weathered_Wood_D_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.7599999904632568,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_022",
+      "label": "Замок · закалённая сталь",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.6929398444389203,
+        0.7090606673106313,
+        0.7076777474572861
+      ],
+      "alpha": 1.0,
+      "roughness": 0.28999999165534973,
+      "metallic": 0.75,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_023",
+      "label": "Замок · матовая латунь",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.7152408833190245,
+        0.5820535024797345,
+        0.3655646289803085
+      ],
+      "alpha": 1.0,
+      "roughness": 0.4300000071525574,
+      "metallic": 0.6700000166893005,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_024",
+      "label": "Кант сливной решётки",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.4391783513939752,
+        0.46254946038176675,
+        0.466106575055139
+      ],
+      "alpha": 1.0,
+      "roughness": 0.3799999952316284,
+      "metallic": 0.4699999988079071,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_025",
+      "label": "Киоск · окрашенная сталь",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.3133041537172613,
+        0.40443810779053685,
+        0.3810918544541135
+      ],
+      "alpha": 1.0,
+      "roughness": 0.49000000953674316,
+      "metallic": 0.1599999964237213,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_026",
+      "label": "Ключевой цилиндр · никель",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.5952234028228012,
+        0.6105501574348606,
+        0.601243396864941
+      ],
+      "alpha": 1.0,
+      "roughness": 0.3100000023841858,
+      "metallic": 0.7200000286102295,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_027",
+      "label": "Крепёж · воронёная сталь",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.3133041537172613,
+        0.3300333065162978,
+        0.3389027919873468
+      ],
+      "alpha": 1.0,
+      "roughness": 0.4300000071525574,
+      "metallic": 0.6399999856948853,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_028",
+      "label": "Крыши и цоколи домов",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.3944328672257886,
+        0.4141472234180254,
+        0.40724129488728705
+      ],
+      "alpha": 1.0,
+      "roughness": 0.7099999785423279,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_029",
+      "label": "Лакированные рейки",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.5420043992890473,
+        0.38709081518548544,
+        0.22935726095216635
+      ],
+      "alpha": 1.0,
+      "roughness": 0.47999998927116394,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_030",
+      "label": "Лампы · тёплые",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9499974492594959,
+        0.9013064520869167,
+        0.7857769270190482
+      ],
+      "alpha": 1.0,
+      "roughness": 0.3799999952316284,
+      "metallic": 0.0,
+      "emission": [
+        2.6699999570846558,
+        2.3700000643730164,
+        1.7399999499320984
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_031",
+      "label": "Листок о закрытии станции",
+      "diffuse": "T_15_notice_Clamp_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.7300000190734863,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_032",
+      "label": "Метромост · бетон",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.5516500401430433,
+        0.5648037793952009,
+        0.5657284345101499
+      ],
+      "alpha": 1.0,
+      "roughness": 0.6899999976158142,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_033",
+      "label": "Метромост · сине-серая балка",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.2995169318147882,
+        0.38260240110351956,
+        0.44672374801876497
+      ],
+      "alpha": 1.0,
+      "roughness": 0.5299999713897705,
+      "metallic": 0.25999999046325684,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_034",
+      "label": "Мокрый след обуви",
+      "diffuse": "T_16_foot_Clamp_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.7300000190734863,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": true,
+      "doubleSided": true,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_087",
+      "label": "Молочный рассеиватель · поворот",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9309246,
+        0.9574864,
+        0.935741
+      ],
+      "alpha": 1.0,
+      "roughness": 0.5199999809265137,
+      "metallic": 0.019999999552965164,
+      "emission": [
+        2.373857685610056,
+        2.4415902743434903,
+        2.386139505380392
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_036",
+      "label": "Нержавейка · сатин",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.6943609777074484,
+        0.7049013454520361,
+        0.6929398444389203
+      ],
+      "alpha": 1.0,
+      "roughness": 0.30000001192092896,
+      "metallic": 0.6800000071525574,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_037",
+      "label": "Окрашенная эмаль · надписи",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9309245565038701,
+        0.9063317593127924,
+        0.8094681526358262
+      ],
+      "alpha": 1.0,
+      "roughness": 0.49000000953674316,
+      "metallic": 0.0,
+      "emission": [
+        0.12750000864267363,
+        0.120000006556511,
+        0.09300000441074374
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_038",
+      "label": "Омск · матовый рассеиватель 0",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9452768982037248,
+        0.9776915566891456,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.3199999928474426,
+      "metallic": 0.0,
+      "emission": [
+        3.607999896526337,
+        3.8949998605251324,
+        4.099999904632568
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_039",
+      "label": "Омск · матовый рассеиватель 1",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9546871607410429,
+        0.875605636235772
+      ],
+      "alpha": 1.0,
+      "roughness": 0.3199999928474426,
+      "metallic": 0.0,
+      "emission": [
+        4.099999904632568,
+        3.6899998164176964,
+        3.0339999685287466
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "label": "Омск · обложки и листовки",
+      "key": "MAT_094",
+      "roughness": 0.84,
+      "normalStrength": 1.0,
+      "rgb": [
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "diffuse": "Omsk_Print_Atlas_Clamp_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "key": "MAT_040",
+      "label": "Омск · панно «Город на Иртыше»",
+      "diffuse": "T_17_mural_Clamp_D.jpg",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "T_18_mural_Clamp_E.jpg",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.7200000286102295,
+      "metallic": 0.0,
+      "emission": [
+        0.06199999898672104,
+        0.06199999898672104,
+        0.06199999898672104
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_042",
+      "label": "Омск · сатинированная потолочная ",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.7287318502245024,
+        0.7287318502245024,
+        0.7118160447130943
+      ],
+      "alpha": 1.0,
+      "roughness": 0.4099999964237213,
+      "metallic": 0.5600000023841858,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_043",
+      "label": "Омск · светлая эмаль",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9452768982037248,
+        0.9260748813048038,
+        0.8703449433985444
+      ],
+      "alpha": 1.0,
+      "roughness": 0.41999998688697815,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_044",
+      "label": "Омск · тёмный гранит цоколя",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.30943930897604827,
+        0.3133041537172613,
+        0.2995169318147882
+      ],
+      "alpha": 1.0,
+      "roughness": 0.3100000023841858,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_045",
+      "label": "Омск · цвет знака М",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.7483790695192482,
+        0.21802099786543028,
+        0.2426936996865593
+      ],
+      "alpha": 1.0,
+      "roughness": 0.4300000071525574,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_046",
+      "label": "Омск · эмаль указателей",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.20598415771281758,
+        0.391516332676248,
+        0.49887355157857777
+      ],
+      "alpha": 1.0,
+      "roughness": 0.4000000059604645,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_047",
+      "label": "Оцинкованные кронштейны",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.5926193754143848,
+        0.6163789973599145,
+        0.6113872119099326
+      ],
+      "alpha": 1.0,
+      "roughness": 0.41999998688697815,
+      "metallic": 0.550000011920929,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_048",
+      "label": "Павильон · дымчатый поликарбонат",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.647632160437468,
+        0.5882464483242904,
+        0.4492038746578179
+      ],
+      "alpha": 0.58,
+      "roughness": 0.3400000035762787,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": true,
+      "doubleSided": true,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_049",
+      "label": "Павильон · коричневый гранит",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.4086340152947256,
+        0.35253901784546365,
+        0.30943930897604827
+      ],
+      "alpha": 1.0,
+      "roughness": 0.41999998688697815,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_050",
+      "label": "Павильон · охристый металл",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.5838315006372918,
+        0.5158437436688594,
+        0.4058426748376153
+      ],
+      "alpha": 1.0,
+      "roughness": 0.5199999809265137,
+      "metallic": 0.3400000035762787,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_098",
+      "label": "Павильон · охристый металл.001",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.5838315006372918,
+        0.5158437436688594,
+        0.4058426748376153
+      ],
+      "alpha": 1.0,
+      "roughness": 0.5199999809265137,
+      "metallic": 0.3400000035762787,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_088",
+      "label": "Переговорник · зелёный индикатор",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.2400937,
+        0.5311358,
+        0.3423734
+      ],
+      "alpha": 1.0,
+      "roughness": 0.3499999940395355,
+      "metallic": 0.05000000074505806,
+      "emission": [
+        0.14405622572427987,
+        0.3186814926632643,
+        0.20542404816281795
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_089",
+      "label": "Переговорник · красная эмаль",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.6262097,
+        0.2849349,
+        0.2347951
+      ],
+      "alpha": 1.0,
+      "roughness": 0.5299999713897705,
+      "metallic": 0.11999999731779099,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_051",
+      "label": "Печать · Бордовая эмаль",
+      "diffuse": "T_21_Omsk_Signage_Atlas_Clamp_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.5199999809265137,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_052",
+      "label": "Печать · Омск · светлая эмаль",
+      "diffuse": "T_21_Omsk_Signage_Atlas_Clamp_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.41999998688697815,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_053",
+      "label": "Печать · Омск · эмаль указателей",
+      "diffuse": "T_21_Omsk_Signage_Atlas_Clamp_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.4000000059604645,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_055",
+      "label": "Печать · Плашка · молочная эмаль",
+      "diffuse": "T_21_Omsk_Signage_Atlas_Clamp_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.47999998927116394,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_057",
+      "label": "Печать · Эмаль указателя · транспо",
+      "diffuse": "T_21_Omsk_Signage_Atlas_Clamp_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.46000000834465027,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "label": "Печать · указатели А — Б",
+      "key": "MAT_093",
+      "roughness": 0.66,
+      "normalStrength": 1.0,
+      "rgb": [
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.06,
+      "alpha": 1.0,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "diffuse": "Omsk_Route_Signs_Clamp_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "key": "MAT_058",
+      "label": "Плашка · молочная эмаль",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9182448882983181,
+        0.9118174489606868,
+        0.8740317935215307
+      ],
+      "alpha": 1.0,
+      "roughness": 0.47999998927116394,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_059",
+      "label": "Побелка потолка",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.7673756654827062,
+        0.7547806511167856,
+        0.7083696561144464
+      ],
+      "alpha": 1.0,
+      "roughness": 0.8199999928474426,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_060",
+      "label": "Погасшие трубки",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.5838315006372918,
+        0.5926193754143848,
+        0.5657284345101499
+      ],
+      "alpha": 1.0,
+      "roughness": 0.4300000071525574,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_061",
+      "label": "Подмокший пол",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.37342673390972153,
+        0.38260240110351956,
+        0.36074691471867004
+      ],
+      "alpha": 1.0,
+      "roughness": 0.15000000596046448,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_062",
+      "label": "Подоснова улицы · серый бетон",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.5271127874042686,
+        0.531135765737353,
+        0.512715789055025
+      ],
+      "alpha": 1.0,
+      "roughness": 0.8799999952316284,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_063",
+      "label": "Покрытие стали · тёмный графит",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.21802099786543028,
+        0.2503092972706152,
+        0.2671173506206565
+      ],
+      "alpha": 1.0,
+      "roughness": 0.4399999976158142,
+      "metallic": 0.3100000023841858,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_064",
+      "label": "Потускневший алюминий",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.642166505276692,
+        0.6538066103058833,
+        0.6382254386230457
+      ],
+      "alpha": 1.0,
+      "roughness": 0.38999998569488525,
+      "metallic": 0.5699999928474426,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_065",
+      "label": "Противоскользящая вставка",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.26006747994260604,
+        0.276193898507297,
+        0.28060425418150625
+      ],
+      "alpha": 1.0,
+      "roughness": 0.7900000214576721,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "label": "Рамка афиш · нейтральная эмаль",
+      "key": "MAT_103",
+      "roughness": 0.6299999952316284,
+      "normalStrength": 1.0,
+      "rgb": [
+        0.23479508418617517,
+        0.2576678286025318,
+        0.2527895399852059
+      ],
+      "metallic": 0.0,
+      "alpha": 1.0,
+      "emission": [
+        0,
+        0,
+        0
+      ],
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "transparent": false,
+      "doubleSided": false
+    },
+    {
+      "key": "MAT_066",
+      "label": "Раствор в швах",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.38410568290740443,
+        0.378048591554889,
+        0.3558497446689142
+      ],
+      "alpha": 1.0,
+      "roughness": 0.7300000190734863,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_067",
+      "label": "Резина и кабели",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.14733287576327567,
+        0.16007763005392425,
+        0.15170371739116362
+      ],
+      "alpha": 1.0,
+      "roughness": 0.7400000095367432,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_068",
+      "label": "Свет под плафоном",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.896243869286423,
+        0.8543058250926958,
+        0.7547806511167856
+      ],
+      "alpha": 1.0,
+      "roughness": 0.4300000071525574,
+      "metallic": 0.0,
+      "emission": [
+        1.0139999256134047,
+        0.9099999511241919,
+        0.6889999375343336
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_069",
+      "label": "Серый гранит 2",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.42091366692367665,
+        0.42358287916830234,
+        0.3973231639903833
+      ],
+      "alpha": 1.0,
+      "roughness": 0.20499999821186066,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_070",
+      "label": "Служебная дверь · синяя эмаль",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.2784092860024425,
+        0.36236147873546487,
+        0.39875866348991545
+      ],
+      "alpha": 1.0,
+      "roughness": 0.5099999904632568,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_071",
+      "label": "Сталь поручней",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.5926193754143848,
+        0.5535535659197649,
+        0.4889993231494378
+      ],
+      "alpha": 1.0,
+      "roughness": 0.3199999928474426,
+      "metallic": 0.6200000047683716,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_072",
+      "label": "Стекло витрины · тонкое",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9113205557546808,
+        0.9593466011468087,
+        0.9593466011468087
+      ],
+      "alpha": 0.11999999731779099,
+      "roughness": 0.10499999672174454,
+      "metallic": 0.029999999329447746,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": true,
+      "doubleSided": true,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_090",
+      "label": "Стенд · схема перехода",
+      "diffuse": "Loop_AnomBoard_Clamp_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "alpha": 1.0,
+      "roughness": 0.5899999737739563,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_073",
+      "label": "Ступени · термообработанный грани",
+      "diffuse": "T_22_Steps_Granite_D_D.png",
+      "normal": "T_23_Steps_Granite_N_N.png",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.6100000143051147,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 0.7200000286102295
+    },
+    {
+      "key": "MAT_074",
+      "label": "Тактильная плитка · литые конусы",
+      "diffuse": "T_24_Tactile_Ochre_D_D.png",
+      "normal": "T_25_Tactile_Ochre_N_N.png",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.6800000071525574,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 0.7200000286102295
+    },
+    {
+      "key": "MAT_075",
+      "label": "Торец камня и отлив",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.4613561380496703,
+        0.48000661436387854,
+        0.466106575055139
+      ],
+      "alpha": 1.0,
+      "roughness": 0.5099999904632568,
+      "metallic": 0.2199999988079071,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_076",
+      "label": "Тёмный анодированный корпус",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.2426936996865593,
+        0.27395757609846605,
+        0.2912897016771316
+      ],
+      "alpha": 1.0,
+      "roughness": 0.4399999976158142,
+      "metallic": 0.27000001072883606,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_077",
+      "label": "Улица · атлас фасадов",
+      "diffuse": "T_26_Omsk_Facades_D_D.jpg",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "T_27_Omsk_Facades_E_E.png",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.7599999904632568,
+      "metallic": 0.0,
+      "emission": [
+        0.6499999761581421,
+        0.6499999761581421,
+        0.6499999761581421
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_078",
+      "label": "Улица · мелкозернистый асфальт",
+      "diffuse": "T_28_Omsk_Asphalt_D_D.jpg",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.7900000214576721,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_079",
+      "label": "Уличная сталь · цинк",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.4314681140474163,
+        0.4649246546733569,
+        0.4637389607427517
+      ],
+      "alpha": 1.0,
+      "roughness": 0.4000000059604645,
+      "metallic": 0.5299999713897705,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_081",
+      "label": "Урна · тёмно-серая эмаль",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.2912897016771316,
+        0.3133041537172613,
+        0.32086812114680424
+      ],
+      "alpha": 1.0,
+      "roughness": 0.46000000834465027,
+      "metallic": 0.20000000298023224,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_082",
+      "label": "Циферблат · печатная эмаль",
+      "diffuse": "T_29_Omsk_Clock_D_Clamp_D.png",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.5699999928474426,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_083",
+      "label": "Часовая метка · красная эмаль",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.6499564513286469,
+        0.2265829329432993,
+        0.20285091977097425
+      ],
+      "alpha": 1.0,
+      "roughness": 0.3499999940395355,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_084",
+      "label": "Чугунная решётка · прорези",
+      "diffuse": "T_30_Grate_Steel_D_D.png",
+      "normal": "T_31_Grate_Steel_N_N.png",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999
+      ],
+      "alpha": 1.0,
+      "roughness": 0.4300000071525574,
+      "metallic": 0.30000001192092896,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 0.7200000286102295
+    },
+    {
+      "key": "MAT_091",
+      "label": "Шильдик · светлый алюминий",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.7287319,
+        0.7483791,
+        0.7179655
+      ],
+      "alpha": 1.0,
+      "roughness": 0.550000011920929,
+      "metallic": 0.2199999988079071,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_092",
+      "label": "Экран · серая эмаль",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.4788676,
+        0.5074483,
+        0.5042543
+      ],
+      "alpha": 1.0,
+      "roughness": 0.625,
+      "metallic": 0.14000000059604645,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    },
+    {
+      "key": "MAT_085",
+      "label": "Эмаль указателя · транспортный си",
+      "diffuse": "",
+      "normal": "",
+      "mask": "",
+      "emissionTexture": "",
+      "rgb": [
+        0.17558162297422616,
+        0.33361512796625997,
+        0.4353444398246758
+      ],
+      "alpha": 1.0,
+      "roughness": 0.46000000834465027,
+      "metallic": 0.0,
+      "emission": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transparent": false,
+      "doubleSided": false,
+      "normalStrength": 1.0
+    }
+  ]
+}
