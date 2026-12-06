@@ -13,6 +13,7 @@
 - Мышь — обзор
 - Левый Shift — быстрый шаг
 - Esc — пауза
+- Alt + Enter - Fullscreen Window
 
 ## Ресурсы и ИИ
 
